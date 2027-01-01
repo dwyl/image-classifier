@@ -42,7 +42,7 @@ defmodule App.MixProject do
     [
       {:phoenix, "1.8.17"},
       {:phoenix_html, "4.3.0"},
-      {:phoenix_live_reload, "1.6.2", only: :dev},
+      {:phoenix_live_reload, "1.7.0", only: :dev},
       {:phoenix_live_view, "1.0.14"},
       {:heroicons, "~> 0.5.3"},
       {:floki, "0.38.5", only: :test},
